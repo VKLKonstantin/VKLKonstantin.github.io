@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wirex.wallet",
+      "sha256_cert_fingerprints": [
+        "5D:B8:32:D0:C7:F6:52:36:14:01:30:C4:63:BF:48:62:0D:60:FA:44:01:0F:F7:0D:64:D6:99:9C:64:0C:9F:F2"
+      ]
+    }
+  }
+]
