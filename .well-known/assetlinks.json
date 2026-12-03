@@ -8,7 +8,8 @@
       "namespace": "android_app",
       "package_name": "com.wirex.wallet",
       "sha256_cert_fingerprints": [
-        "5D:B8:32:D0:C7:F6:52:36:14:01:30:C4:63:BF:48:62:0D:60:FA:44:01:0F:F7:0D:64:D6:99:9C:64:0C:9F:F2"
+        "5D:B8:32:D0:C7:F6:52:36:14:01:30:C4:63:BF:48:62:0D:60:FA:44:01:0F:F7:0D:64:D6:99:9C:64:0C:9F:F2",
+        "B5:68:56:6F:51:F5:EC:1B:C9:39:26:33:AC:6A:2F:3E:60:A5:AD:5D:87:95:D7:89:4F:3D:C7:A1:1F:D5:4D:0B"
       ]
     }
   }
